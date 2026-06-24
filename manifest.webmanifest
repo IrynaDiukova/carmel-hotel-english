@@ -1,0 +1,20 @@
+{
+  "name": "Carmel Hotel — work standards",
+  "short_name": "Carmel Hotel",
+  "description": "Carmel Hotel employee work standards: rules, room codes, WhatsApp task examples, room inspection and preparation.",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e7f1fb",
+  "theme_color": "#cfe4f5",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

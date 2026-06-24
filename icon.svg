@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#37c4b4"/>
+      <stop offset="1" stop-color="#0f8a7e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- свуш -->
+  <path d="M120,250 C190,212 268,204 326,222 C362,233 392,226 420,196
+           C408,234 366,256 312,248 C254,240 188,242 132,268 Z"
+        fill="#ffffff"/>
+  <path d="M300,218 C352,210 392,212 420,196 C392,202 352,204 312,210 Z"
+        fill="#ffffff" opacity="0.55"/>
+  <!-- CARMEL HOTEL -->
+  <text x="256" y="332" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif"
+        font-size="62" font-weight="700" fill="#ffffff" letter-spacing="6">CARMEL</text>
+  <text x="256" y="378" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif"
+        font-size="34" font-weight="400" fill="#eafdfa" letter-spacing="10">HOTEL</text>
+</svg>
